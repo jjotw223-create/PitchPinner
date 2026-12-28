@@ -1,18 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36943527/README.md)
-# PitchPin: real-time pitch correction (VST3 + standalone)
-
-## Build
-Windows: install Visual Studio 2022 ("Desktop development with C++"), CMake and Git.
-macOS: install Xcode command line tools, CMake and Git.
-
-    cmake -B build -DCMAKE_BUILD_TYPE=Release
-    cmake --build build --config Release
-
-Output: build/PitchPin_artefacts/Release/VST3/PitchPin.vst3
-Copy it to C:\Program Files\Common Files\VST3 (Windows) or ~/Library/Audio/Plug-Ins/VST3 (macOS), then rescan in your DAW.
-
-No compiler? Push this folder to a GitHub repo; the Actions tab builds Windows and macOS versions to download.
-macOS may block unsigned downloads: xattr -cr PitchPin.vst3
 
 ## Controls
 - Key, Scale: the notes the voice is pulled to
